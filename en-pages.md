@@ -1,7 +1,7 @@
 We currently provide the adjust™ SDK for the following platforms. Click on a link to find the respective downloads and installation instructions.
 
 * [adjust SDK for iOS][ios]
-* [adjust Android SDK README][android]
+* [adjust SDK for Android][android]
 * [adjust SDK for Windows][windows]
 * [adjust SDK for Adobe Air][air]
 * [adjust SDK for Unity][unity]
