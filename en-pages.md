@@ -10,6 +10,12 @@ We currently provide the adjust™ SDK for the following platforms. Click on a l
 * [adjust SDK for Xamarin][xamarin]
 * [adjust SDK for Cocos2d-x][cocos2dx]
 
+
+NEXT WE WANNA HAVE ALL THE "PLUG INS"
+* [webviews]
+* [criteo]
+* [Etc]
+
 [ios]: https://github.com/adjust/ios_sdk
 [android]: https://github.com/adjust/android_sdk
 [windows]: https://github.com/adjust/windows_sdk
