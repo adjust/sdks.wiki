@@ -1,3 +1,4 @@
+CHINESE
 We currently provide the adjust™ SDK for the following platforms. Click on a link to find the respective downloads and installation instructions.
 
 * [adjust SDK for iOS][ios]
