@@ -1,5 +1,6 @@
-ZH </br>
-We currently provide the adjust™ SDK for the following platforms. Click on a link to find the respective downloads and installation instructions.
+ZH 
+
+目前我们为以下平台提供adjust™ SDK 。点击链接找到相应的下载和安装说明。
 
 * [adjust SDK for iOS][ios]
 * [adjust SDK for Android][android]
