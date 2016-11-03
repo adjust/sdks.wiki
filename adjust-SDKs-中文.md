@@ -17,7 +17,7 @@ ZH
 [windows]: https://github.com/adjust/windows_sdk
 [unity]: https://github.com/adjust/unity_sdk
 [air]: https://github.com/adjust/adobe_air_sdk
-[cordova]: https://github.com/adjust/cordova_sdk/wiki/adjust-Cordova-SDK-%E4%B8%AD%E6%96%87
+[cordova]: https://github.com/adjust/cordova_sdk/wiki/%E4%B8%BB%E9%A1%B5
 [marmalade]: https://github.com/adjust/marmalade_sdk
 [xamarin]: https://github.com/adjust/xamarin_sdk
 [cocos2dx]: https://github.com/adjust/cocos2dx_sdk
