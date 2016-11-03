@@ -1,4 +1,6 @@
-Welcome to the sdks wiki!
+## Welcome to the adjust SDKs wiki!
+
+# Click on the flag for the language which makes the most sense to you to see the links to the sdk instructions in that language
 
 [<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1ec-1f1e7.png.pagespeed.ic.aE0LdRfSI9.png">][en-pages]
 [<img src="https://www.emojibase.com/resources/img/emojis/apple/x1f1e8-1f1f3.png.pagespeed.ic.JY02rF2uXX.png">][zh-pages]
