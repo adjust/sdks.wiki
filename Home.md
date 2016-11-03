@@ -8,6 +8,6 @@ Welcome to the sdks wiki!
 
 
 [zh-pages]:                 https://github.com/adjust/sdks/wiki/adjust-SDKs-%E4%B8%AD%E6%96%87
-[ja-pages]:                 https://github.com/adjust/sdks/wiki/adjust-SDKs-%E4%B8%AD%E6%96%87
+[ja-pages]:                 https://github.com/adjust/sdks/wiki/adjust-SDKs-%E6%97%A5%E6%9C%AC%E8%AA%9E
 [ko-pages]:                 https://github.com/adjust/sdks/wiki/adjust-SDKs-%ED%95%9C%EA%B5%AD%EC%96%B4
 [en-pages]:                 https://github.com/adjust/sdks/wiki/adjust-SDKs-(en)
