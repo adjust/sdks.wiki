@@ -16,7 +16,7 @@ JA We currently provide the adjust™ SDK for the following platforms. Click on 
 [windows]: https://github.com/adjust/windows_sdk
 [unity]: https://github.com/adjust/unity_sdk
 [air]: https://github.com/adjust/adobe_air_sdk
-[cordova]: https://github.com/adjust/cordova_sdk
+[cordova]: https://github.com/adjust/cordova_sdk/wiki/adjust-Cordova-SDK-%E6%97%A5%E6%9C%AC%E8%AA%9E
 [marmalade]: https://github.com/adjust/marmalade_sdk
 [xamarin]: https://github.com/adjust/xamarin_sdk
 [cocos2dx]: https://github.com/adjust/cocos2dx_sdk
